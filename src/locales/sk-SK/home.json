@@ -1,14 +1,14 @@
 {
   "home": {
-    "slogan": "Vložte odkaz na video a hneď sťahujte",
+    "slogan": "Vložte odkaz na video a sťahujte okamžite",
     "inputPlaceholder": "Zadajte URL videa...",
     "parse": "Analyzovať",
-    "pasteFromClipboard": "Vložiť zo schránky",
+    "pasteFromClipboard": "Vložiť",
     "parseHistory": "História",
     "noHistory": "Zatiaľ žiadna história",
     "enterValidUrl": "Zadajte prosím platnú URL adresu",
-    "standardMode": "Štandardne",
-    "batchMode": "Hromadne",
+    "standardMode": "Štandard",
+    "batchMode": "Dávka",
     "batchPlaceholder": "Do každého riadku vložte jednu URL adresu videa; duplicitné položky sa automaticky odstránia\nStlačte klávesovú skratku Ctrl + Enter na spustenie analýzy",
     "parseBatch": "Analyzovať {count} URL adries",
     "batchEmpty": "Zadajte aspoň jednu platnú URL adresu",
